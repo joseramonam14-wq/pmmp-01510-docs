@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joseramonam14-wq.github.io/pmmp-01510-docs/sitemap.xml
